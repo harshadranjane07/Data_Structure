@@ -23,11 +23,11 @@ void enqueue(struct node **first,int iNo)  //InsertLast
     else
     {
         temp = *first;
-    while(temp->next!= NULL)
-    {
-        temp = temp->next;
-    }
-    temp->next = newn;
+        while(temp->next!= NULL)
+        {
+            temp = temp->next;
+        }
+        temp->next = newn;
     }
      
 
